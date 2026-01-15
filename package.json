@@ -1,22 +1,25 @@
 {
-    "name": "anon",
-    "description": "Tweet anonymous edits to Wikipedia from IP ranges.",
+    "name": "vic-emergency-alerts",
+    "description": "Monitor VicEmergency alerts and post updates to social media platforms.",
     "homepage": "http://github.com/edsu/anon",
     "license": "CC0-1.0",
-    "version": "0.0.3",
+    "version": "1.0.0",
     "dependencies": {
       "twit": "latest",
-      "wikichanges": "latest",
+      "axios": "latest",
+      "cheerio": "latest",
+      "mastodon-api": "latest",
+      "@atproto/api": "latest",
       "coffee-script": "latest",
       "minimist": "latest",
-      "netmask": "latest"
+      "node-schedule": "latest"
     },
     "devDependencies": {
       "mocha": "latest",
       "chai": "latest"
     },
     "bin": {
-      "anon": "./bin/anon"
+      "emergency-alerts": "./bin/anon"
     },
     "scripts": {
         "test": "mocha --colors --reporter spec --compilers coffee:coffee-script/register test.coffee"
