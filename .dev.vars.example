@@ -1,0 +1,23 @@
+# Copy this file to .dev.vars for local development
+# Never commit .dev.vars to version control!
+
+# Emergency URL (usually doesn't need to change)
+EMERGENCY_URL=https://emergency.vic.gov.au/public/textonly.html
+
+# Enable platforms (comma-separated: twitter,mastodon,bluesky)
+ENABLED_PLATFORMS=mastodon,bluesky
+
+# Severity filters (comma-separated: Extreme,Moderate,Minor)
+SEVERITY_FILTERS=Extreme,Moderate
+
+# Twitter/X credentials
+# Note: For production, use OAuth 1.0a or get a Bearer token
+TWITTER_BEARER_TOKEN=your_twitter_bearer_token_here
+
+# Mastodon credentials
+MASTODON_ACCESS_TOKEN=your_mastodon_access_token_here
+MASTODON_API_URL=https://mastodon.social/api/v1/
+
+# Bluesky credentials
+BLUESKY_IDENTIFIER=your_handle.bsky.social
+BLUESKY_PASSWORD=your_app_password_here

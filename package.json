@@ -1,27 +1,19 @@
 {
     "name": "vic-emergency-alerts",
-    "description": "Monitor VicEmergency alerts and post updates to social media platforms.",
+    "description": "Monitor VicEmergency alerts and post updates to social media platforms via Cloudflare Workers.",
     "homepage": "http://github.com/edsu/anon",
     "license": "CC0-1.0",
-    "version": "1.0.0",
-    "dependencies": {
-      "twit": "latest",
-      "axios": "latest",
-      "cheerio": "latest",
-      "mastodon-api": "latest",
-      "@atproto/api": "latest",
-      "coffee-script": "latest",
-      "minimist": "latest",
-      "node-schedule": "latest"
+    "version": "2.0.0",
+    "type": "module",
+    "scripts": {
+      "dev": "wrangler dev",
+      "deploy": "wrangler deploy",
+      "tail": "wrangler tail",
+      "test": "vitest"
     },
     "devDependencies": {
-      "mocha": "latest",
-      "chai": "latest"
-    },
-    "bin": {
-      "emergency-alerts": "./bin/anon"
-    },
-    "scripts": {
-        "test": "mocha --colors --reporter spec --compilers coffee:coffee-script/register test.coffee"
+      "@cloudflare/workers-types": "^4.20241127.0",
+      "vitest": "^1.0.0",
+      "wrangler": "^3.0.0"
     }
 }

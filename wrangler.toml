@@ -1,0 +1,29 @@
+name = "vic-emergency-alerts"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# KV namespace for storing event cache
+[[kv_namespaces]]
+binding = "EVENT_CACHE"
+id = "your_kv_namespace_id"
+preview_id = "your_preview_kv_namespace_id"
+
+# Cron trigger - runs every 5 minutes
+[triggers]
+crons = ["*/5 * * * *"]
+
+# Environment variables (secrets should be set via wrangler secret put)
+[vars]
+EMERGENCY_URL = "https://emergency.vic.gov.au/public/textonly.html"
+
+# To add secrets, use:
+# wrangler secret put TWITTER_CONSUMER_KEY
+# wrangler secret put TWITTER_CONSUMER_SECRET
+# wrangler secret put TWITTER_ACCESS_TOKEN
+# wrangler secret put TWITTER_ACCESS_TOKEN_SECRET
+# wrangler secret put MASTODON_ACCESS_TOKEN
+# wrangler secret put MASTODON_API_URL
+# wrangler secret put BLUESKY_IDENTIFIER
+# wrangler secret put BLUESKY_PASSWORD
+# wrangler secret put ENABLED_PLATFORMS (comma-separated: twitter,mastodon,bluesky)
+# wrangler secret put SEVERITY_FILTERS (comma-separated: Extreme,Moderate,Minor)
